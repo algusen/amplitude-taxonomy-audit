@@ -1,0 +1,28 @@
+# Local data and generated reports
+/data/
+/reports/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.xlsx
+*.zip
+*.gz
+*.jsonl
+*.ndjson
+*.log
+
+# Local configuration
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python and macOS
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
